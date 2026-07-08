@@ -6,7 +6,7 @@ Tenho foco em desenvolvimento de aplicações web e mobile utilizando React, Rea
 
 ## 🚀 Projeto principal
 
-### 📱 Ajuê2
+### 📱 Ajuê
 
 Aplicativo de corrida desenvolvido em React Native.
 
@@ -30,10 +30,10 @@ Objetivos do projeto:
 
 ## 📚 Atualmente
 
-- Desenvolvendo o Ajuê2
+- Desenvolvendo o Ajuê
 - Construindo meu portfólio
 - Buscando oportunidades como desenvolvedor freelancer
 
 ## 📫 Contato
 
-79988529932
+79988529932(apenas mensagens)
