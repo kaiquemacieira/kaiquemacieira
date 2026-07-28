@@ -6,7 +6,7 @@ Tenho foco em desenvolvimento de aplicações web e mobile utilizando React, Rea
 
 ## 🚀 Projeto principal
 
-### 📱 [Ajuê](https://copa-vela-2026.vercel.app/)
+### 📱 (https://copa-vela-2026.vercel.app/)
 
 Aplicativo de corrida desenvolvido em React Native.
 
