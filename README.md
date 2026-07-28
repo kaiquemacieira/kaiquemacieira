@@ -1,12 +1,12 @@
 # Olá! Eu sou Kaique 👋
 
-💻 Desenvolvedor Full Stack em formação.
+💻 Desenvolvedor Full Stack
 
 Tenho foco em desenvolvimento de aplicações web e mobile utilizando React, React Native e TypeScript.
 
 ## 🚀 Projeto principal
 
-### 📱 Ajuê
+### 📱 [Ajuê](https://copa-vela-2026.vercel.app/)
 
 Aplicativo de corrida desenvolvido em React Native.
 
