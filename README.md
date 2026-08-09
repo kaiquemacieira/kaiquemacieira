@@ -1,39 +1,12 @@
-# Olá! Eu sou Kaique 👋
+# Olá! I am Kaique Macieira 👋
 
 💻 Desenvolvedor Full Stack
 
-Tenho foco em desenvolvimento de aplicações web e mobile utilizando React, React Native e TypeScript.
+I focus on web and mobile application development using React, React Native, TypeScript, and Next.js.
 
-## 🚀 Projeto principal
+(https://portfolio-ka-macieira.vercel.app)
 
 ### 📱 (https://copa-vela-2026.vercel.app/)
 
-Aplicativo de corrida desenvolvido em React Native.
 
-Objetivos do projeto:
-
-- acompanhamento de corridas
-- histórico de treinos
-- pace
-- distância
-- tempo
-- evolução do usuário
-
-## 🛠 Tecnologias
-
-- React
-- React Native
-- TypeScript
-- Firebase
-- Git
-- GitHub
-
-## 📚 Atualmente
-
-- Desenvolvendo o Ajuê
-- Construindo meu portfólio
-- Buscando oportunidades como desenvolvedor freelancer
-
-## 📫 Contato
-
-79988529932(apenas mensagens)
+79988529932(only messages)
