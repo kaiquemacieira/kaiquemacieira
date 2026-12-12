@@ -6,7 +6,4 @@ I focus on web and mobile application development using React, React Native, Typ
 
 (https://portfolio-ka-macieira.vercel.app)
 
-### 📱 (https://copa-vela-2026.vercel.app/)
-
-
 79988529932(only messages)
